@@ -1,4 +1,4 @@
-# 📚 Hybrid Book Recommender System
+# Hybrid Book Recommender System
 
 ML-проект по построению рекомендательной системы книг с использованием content-based filtering, collaborative filtering и matrix factorization.
 
@@ -13,7 +13,7 @@ ML-проект по построению рекомендательной си�
 
 ---
 
-# 🎯 Project Goal
+# Project Goal
 
 Построить систему рекомендаций книг, которая учитывает:
 
@@ -24,7 +24,7 @@ ML-проект по построению рекомендательной си�
 
 ---
 
-# 📊 Dataset
+# Dataset
 
 Используется Goodreads Books Dataset.
 
@@ -39,7 +39,7 @@ ML-проект по построению рекомендательной си�
 
 ---
 
-# 🔍 Exploratory Data Analysis
+# Exploratory Data Analysis
 
 В рамках EDA были проанализированы:
 
@@ -54,7 +54,7 @@ EDA помог определить ограничения данных и вы�
 
 ---
 
-# 🧠 Implemented Models
+# Implemented Models
 
 ## Popularity-Based Recommender
 
@@ -115,7 +115,7 @@ Hybrid модель объединяет:
 
 ---
 
-# 🔄 Project Pipeline
+# Project Pipeline
 
 ```text
 Raw Data
@@ -139,7 +139,7 @@ Hybrid Recommendations
 
 ---
 
-# 📈 Evaluation
+# Evaluation
 
 Для оценки качества top-N рекомендаций использовались ranking-метрики:
 
@@ -151,7 +151,7 @@ Hybrid Recommendations
 
 ---
 
-# 📊 Results
+# Results
 
 ## Main Evaluation
 
@@ -169,7 +169,7 @@ Hybrid Recommendations
 
 ---
 
-# 📌 Key Findings
+# Key Findings
 
 - Popularity-based рекомендации подходят как baseline.
 - Content-based filtering хорошо ищет похожие книги.
@@ -179,7 +179,7 @@ Hybrid Recommendations
 
 ---
 
-# 🛠 Tech Stack
+# Tech Stack
 
 - Python
 - pandas
@@ -193,7 +193,7 @@ Hybrid Recommendations
 
 ---
 
-# 🗂 Project Structure
+# Project Structure
 
 ```text
 book-recommender-system/
@@ -206,7 +206,7 @@ book-recommender-system/
 
 ---
 
-# 🚀 Installation
+# Installation
 
 ## Clone repository
 
@@ -240,7 +240,7 @@ hybrid_recommender_system.ipynb
 
 ---
 
-# 🧪 Example Usage
+# Example Usage
 
 ```python
 recommend_svd_df(
@@ -263,7 +263,7 @@ Example output:
 
 ---
 
-# 🚧 Future Improvements
+# Future Improvements
 
 - Add ALS model for implicit feedback
 - Implement ANN retrieval with Annoy or Faiss
@@ -275,7 +275,7 @@ Example output:
 
 ---
 
-# ✅ Conclusion
+# Conclusion
 
 Проект демонстрирует полный цикл разработки рекомендательной системы:
 
